@@ -1,0 +1,1 @@
+import SearchBox from "./components/SearchBox.js"; import ResultadosPage from "./pages/ResultadosPage.js"; document.addEventListener("DOMContentLoaded", () => { new SearchBox(); new ResultadosPage(); });

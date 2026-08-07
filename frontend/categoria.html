@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogo Online - VM Industrial</title>
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      * {
+        font-family: "Roboto", sans-serif !important;
+      }
+
+      .titulos {
+        font-size: 3rem;
+        font-weight: regular;
+        color: #675757;
+      }
+
+      .card-body {
+        box-shadow: 0 15px 15px 5px rgba(113, 110, 110, 0.1) !important;
+      }
+
+      .text-muted-hover:hover {
+        color: #0d6efd !important; /* Cor primária do Bootstrap ao passar o mouse */
+        transition: color 0.2s ease-in-out;
+      }
+
+      .btn-outline-success {
+        background-color: #ffffff !important;
+        color: #d06f32 !important;
+        border: 1px solid #d06f32 !important;
+      }
+
+      .btn-outline-success:hover {
+        background-color: #d06f32 !important;
+        color: white !important;
+      }
+
+      .whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        font-size: 28px;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+      }
+    </style>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--INICIO NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top shadow-lg">
+      <div class="container mx-auto">
+        <a class="navbar-brand" href="index.html"
+          ><img
+            src="./assets/logos/logoVM.png"
+            alt="Logotipo da Empresa"
+            class="img-fluid"
+            style="max-height: 70px"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link fs-5" aria-current="page" href="#"
+                >Materiais Elétricos</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fs-5" href="#">Automação Industrial</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-5" href="#">Iluminação</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-5" href="#">EPIs</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle fs-5"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Todas as categorias
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><a class="dropdown-item" href="#">Categoria</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#"
+                    >Mais um pouco de categoria</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <form
+            class="d-flex flex-grow-1 ms-lg-4"
+            role="search"
+            style="max-width: 450px"
+          >
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="O que você está procurando?"
+              aria-label="Search"
+            />
+            <button
+              class="btn btn-outline-success btn-lg rounded-circle d-flex align-items-center justify-content-center"
+              type="submit"
+              aria-label="Procurar"
+              style="width: 48px; height: 48px; min-width: 48px; padding: 0"
+            >
+              <!-- Ícone de Lupa (Bootstrap Icons SVG) -->
+              <svg
+                xmlns="http://w3.org"
+                width="20"
+                height="20"
+                fill="currentColor"
+                class="bi bi-search"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+                />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!--TERMINO DO NAVBAR-->
+
+    <div class="container" style="height: 60px"></div>
+
+    <!-- CONTEÚDO ENTRE NAVBAR E FOOTER -->
+    <div class="container mt-5 pt-5">
+      <h1 class="mb-4 titulos">Automação Industrial</h1>
+
+      <div class="row g-3">
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/reles.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">CLP WEG CLIC-02</h6>
+
+              <p class="small text-muted mb-2">
+                Controlador lógico programável.
+              </p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Inversor CFW500</h6>
+
+              <p class="small text-muted mb-2">Inversor de frequência WEG.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/reles.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Relé de Segurança</h6>
+
+              <p class="small text-muted mb-2">Aplicações industriais.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto -->
+        <div class="col-2">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./assets/fontedealimentacao.webp"
+              class="card-img-top p-2"
+              style="height: 180px; object-fit: contain"
+            />
+
+            <div class="card-body p-3">
+              <h6 class="fw-bold">Fonte 24V</h6>
+
+              <p class="small text-muted mb-2">Fonte industrial chaveada.</p>
+
+              <a
+                href="produto.html"
+                class="btn btn-outline-success btn-sm w-100"
+              >
+                Ver Produto
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--PAGINAÇÃO-->
+    <nav
+      aria-label="Page navigation example"
+      class="d-flex justify-content-center mt-5"
+    >
+      <ul class="pagination">
+        <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+        <li class="page-item"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+      </ul>
+    </nav>
+
+    <!--INICIO AREA BANNER-->
+    <div class="container-fluid px-0 mt-5">
+      <div class="banner-wrapper" style="position: relative; width: 100%">
+        <img
+          src="./assets/WDC_VARIABLE_SPEED_DRIVE_CFW11_SERIES_BANNER_PT.webp"
+          class="w-100"
+          alt="Descrição do Banner"
+        />
+
+        <!-- Opcional: Conteúdo sobre o banner (texto, botão, etc.) -->
+        <div
+          class="banner-overlay"
+          style="
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+          "
+        ></div>
+      </div>
+    </div>
+    <!--TERMINO AREA BANNER-->
+
+    <!--FOOTER-->
+    <footer class="bg-light text-light py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- COLUNA 1: LOGOTIPO (À Esquerda) -->
+          <div class="col-12 col-md-3">
+            <!-- Substitua o src pelo caminho do seu logotipo -->
+            <img
+              src="./assets/logos/logoVM.png"
+              alt="Logotipo da Empresa"
+              class="img-fluid mb-3"
+              style="max-height: 140px"
+            />
+            <p class="text-dark small">
+              Tudo em Automação Industrial e Materiais Elétricos
+            </p>
+          </div>
+
+          <!-- COLUNA 2: LISTA DE LINKS (6 Itens) -->
+          <div class="col-12 col-sm-6 col-md-3">
+            <h5 class="text-uppercase mb-3 fs-6 fw-bold text-dark">Produtos</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >Materiais Elétricos</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >Automação Industrial</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >Iluminação</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >EPIs</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- COLUNA 3: ENDEREÇO -->
+          <div class="col-12 col-sm-6 col-md-3">
+            <h5 class="text-uppercase text-dark mb-3 fs-6 fw-bold">Endereço</h5>
+            <address class="text-dark small lh-lg mb-0">
+              Av. Paulista, 1000 — 10º Andar<br />
+              Bela Vista, São Paulo - SP<br />
+              CEP: 01310-100<br />
+              <span class="text-dark">Telefone:</span> (11) 4004-0000
+            </address>
+          </div>
+
+          <!-- COLUNA 4: CAPTAÇÃO DE EMAIL (Newsletter) -->
+          <div class="col-12 col-md-3">
+            <h5 class="text-uppercase mb-3 fs-6 fw-bold">Newsletter</h5>
+            <p class="text-dark small">
+              Inscreva-se para receber atualizações importantes.
+            </p>
+
+            <!-- Formulário preparado para backend -->
+            <form action="/salvar-email" method="POST">
+              <div class="input-group">
+                <input
+                  type="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="Seu melhor e-mail"
+                  aria-label="Seu melhor e-mail"
+                  required
+                />
+                <button class="btn btn-outline-success" type="submit">
+                  Cadastrar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- LINHA DE CRÉDITOS (Parte inferior do rodapé) -->
+        <hr class="text-muted my-4" />
+        <div class="row">
+          <div class="col text-center">
+            <p class="text-dark small mb-0">
+              &copy; 2026 VM Industrial. Todos os direitos reservados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- CSS Opcional para efeito de hover nos links -->
+    <style>
+      .text-muted-hover:hover {
+        color: #0d6efd !important; /* Cor primária do Bootstrap ao passar o mouse */
+        transition: color 0.2s ease-in-out;
+      }
+
+      .whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        font-size: 28px;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+      }
+    </style>
+
+    <a href="#" class="whatsapp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/config.js"></script>
+
+    <script src="js/api.js"></script>
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/loading.js"></script>
+
+    <script src="js/services/SearchService.js"></script>
+
+    <script src="js/components/SearchResultItem.js"></script>
+
+    <script src="js/components/SearchBox.js"></script>
+
+    <script src="js/components/ProductCard.js"></script>
+
+    <script src="js/resultados.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <!-- Bootstrap JS Bundle v5.3.8 -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

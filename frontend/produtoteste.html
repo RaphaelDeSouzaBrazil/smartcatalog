@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogo Online - VM Industrial</title>
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      * {
+        font-family: "Roboto", sans-serif !important;
+      }
+
+      .titulos {
+        font-size: 3rem;
+        font-weight: regular;
+        color: #675757;
+      }
+
+      .card-body {
+        box-shadow: 0 15px 15px 5px rgba(113, 110, 110, 0.1) !important;
+      }
+
+      .card {
+        border: none;
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card-img-top {
+        object-fit: contain;
+      }
+
+      .produto-imagem {
+        max-height: 500px;
+        object-fit: contain;
+      }
+
+      .breadcrumb a {
+        text-decoration: none;
+      }
+
+      .btn-success {
+        background-color: #d06f32 !important;
+        border-color: #d06f32 !important;
+      }
+
+      .btn-success:hover {
+        background-color: #ffc19b !important;
+        border-color: #d06f32 !important;
+        color: #d06f32 !important;
+      }
+
+      .btn-outline-success {
+        background-color: #ffffff !important;
+        color: #d06f32 !important;
+        border: 1px solid #d06f32 !important;
+      }
+
+      .btn-outline-success:hover {
+        background-color: #d06f32 !important;
+        color: white !important;
+      }
+    </style>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--INICIO NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top shadow-lg">
+      <div class="container mx-auto">
+        <a class="navbar-brand" href="index.html"
+          ><img
+            src="./assets/logos/logoVM.png"
+            alt="Logotipo da Empresa"
+            class="img-fluid"
+            style="max-height: 70px"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link fs-5" aria-current="page" href="categoria.html"
+                >Materiais Elétricos</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-5" href="categoria.html"
+                >Automação Industrial</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-5" href="categoria.html">Iluminação</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fs-5" href="categoria.html">EPIs</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle fs-5"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Todas as categorias
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html">Categoria</a>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="categoria.html"
+                    >Mais um pouco de categoria</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <form
+            class="d-flex flex-grow-1 ms-lg-4"
+            role="search"
+            style="max-width: 450px"
+          >
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="O que você está procurando?"
+              aria-label="Search"
+            />
+            <button
+              class="btn btn-outline-success btn-lg rounded-circle d-flex align-items-center justify-content-center"
+              type="submit"
+              aria-label="Procurar"
+              style="width: 48px; height: 48px; min-width: 48px; padding: 0"
+              href="resultados.html"
+            >
+              <!-- Ícone de Lupa (Bootstrap Icons SVG) -->
+              <svg
+                xmlns="http://w3.org"
+                width="20"
+                height="20"
+                fill="currentColor"
+                class="bi bi-search"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+                />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!--TERMINO DO NAVBAR-->
+    <!-- CONTEÚDO ENTRE NAVBAR E FOOTER -->
+
+    <div class="container" style="height: 60px"></div>
+
+    <div class="container mt-5 pt-5">
+      <div class="row mt-4">
+        <!-- Foto -->
+        <div class="col-lg-5">
+          <div class="card shadow-sm">
+            <img
+              src="./assets/inversores.webp"
+              class="img-fluid w-75 p-4"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <!-- Dados -->
+        <div class="col-lg-7">
+          <h1 class="fw-bold mb-3">Inversor de Frequência WEG CFW500</h1>
+
+          <h3 class="text-success fw-bold mb-4">Consulte Valor</h3>
+
+          <p class="text-muted">Código: CFW500-A</p>
+
+          <hr />
+
+          <h5>Descrição</h5>
+
+          <p>
+            Inversor de frequência compacto para automação industrial, controle
+            de motores trifásicos e aplicações em máquinas.
+          </p>
+
+          <hr />
+
+          <h5>Características</h5>
+
+          <ul>
+            <li>Marca: WEG</li>
+            <li>Modelo: CFW500</li>
+            <li>Tensão: 220V</li>
+            <li>Proteção IP20</li>
+            <li>Interface digital integrada</li>
+          </ul>
+
+          <div class="d-grid gap-2 mt-4">
+            <a href="#" class="btn btn-success btn-lg w-50">
+              Solicitar Orçamento
+            </a>
+
+            <a href="#" class="btn btn-outline-success w-50">
+              Falar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container" style="height: 100px"></div>
+
+    <!--FOOTER-->
+    <footer class="bg-light text-light py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- COLUNA 1: LOGOTIPO (À Esquerda) -->
+          <div class="col-12 col-md-3">
+            <!-- Substitua o src pelo caminho do seu logotipo -->
+            <img
+              src="./assets/logos/logoVM.png"
+              alt="Logotipo da Empresa"
+              class="img-fluid mb-3"
+              style="max-height: 140px"
+            />
+            <p class="text-dark small">
+              Tudo em Automação Industrial e Materiais Elétricos
+            </p>
+          </div>
+
+          <!-- COLUNA 2: LISTA DE LINKS (6 Itens) -->
+          <div class="col-12 col-sm-6 col-md-3">
+            <h5 class="text-uppercase mb-3 fs-6 fw-bold text-dark">Produtos</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >Materiais Elétricos</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >Automação Industrial</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >Iluminação</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-decoration-none text-muted-hover link-dark"
+                  >EPIs</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- COLUNA 3: ENDEREÇO -->
+          <div class="col-12 col-sm-6 col-md-3">
+            <h5 class="text-uppercase text-dark mb-3 fs-6 fw-bold">Endereço</h5>
+            <address class="text-dark small lh-lg mb-0">
+              Av. Paulista, 1000 — 10º Andar<br />
+              Bela Vista, São Paulo - SP<br />
+              CEP: 01310-100<br />
+              <span class="text-dark">Telefone:</span> (11) 4004-0000
+            </address>
+          </div>
+
+          <!-- COLUNA 4: CAPTAÇÃO DE EMAIL (Newsletter) -->
+          <div class="col-12 col-md-3">
+            <h5 class="text-uppercase mb-3 fs-6 fw-bold">Newsletter</h5>
+            <p class="text-dark small">
+              Inscreva-se para receber atualizações importantes.
+            </p>
+
+            <!-- Formulário preparado para backend -->
+            <form action="/salvar-email" method="POST">
+              <div class="input-group">
+                <input
+                  type="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="Seu melhor e-mail"
+                  aria-label="Seu melhor e-mail"
+                  required
+                />
+                <button class="btn btn-outline-success" type="submit">
+                  Cadastrar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- LINHA DE CRÉDITOS (Parte inferior do rodapé) -->
+        <hr class="text-muted my-4" />
+        <div class="row">
+          <div class="col text-center">
+            <p class="text-dark small mb-0">
+              &copy; 2026 VM Industrial. Todos os direitos reservados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- CSS Opcional para efeito de hover nos links -->
+    <style>
+      .text-muted-hover:hover {
+        color: #0d6efd !important; /* Cor primária do Bootstrap ao passar o mouse */
+        transition: color 0.2s ease-in-out;
+      }
+
+      .whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        font-size: 28px;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+      }
+    </style>
+
+    <a href="#" class="whatsapp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/config.js"></script>
+
+    <script src="js/api.js"></script>
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/loading.js"></script>
+
+    <script src="js/services/SearchService.js"></script>
+
+    <script src="js/components/SearchResultItem.js"></script>
+
+    <script src="js/components/SearchBox.js"></script>
+
+    <script src="js/components/ProductCard.js"></script>
+
+    <script src="js/resultados.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <!-- Bootstrap JS Bundle v5.3.8 -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
