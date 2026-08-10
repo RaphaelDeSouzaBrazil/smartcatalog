@@ -1,5 +1,3 @@
-VM Industrial — Catálogo Digital de Produtos
-
 Catálogo digital voltado à consulta e apresentação de produtos.
 
 O projeto transforma uma base extensa de produtos originalmente mantida em planilha em uma aplicação web pesquisável, utilizando MongoDB, Node.js, Express e JavaScript Vanilla.
