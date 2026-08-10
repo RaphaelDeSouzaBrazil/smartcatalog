@@ -19,14 +19,6 @@ VISÃO GERAL
 
 A aplicação é dividida em duas partes principais:
 
-VM Industrial
-│
-├── frontend/
-│   └── Interface do catálogo
-│
-└── backend/
-    └── API + MongoDB
-
 O frontend consome exclusivamente a API do backend.
 
 Browser
@@ -137,53 +129,6 @@ Principais operações:
 
 Models
 Representam os documentos armazenados no MongoDB através do Mongoose.
-
-============================================================
-ESTRUTURA APROXIMADA DO PROJETO
-============================================================
-
-catalogo/
-│
-├── backend/
-│   ├── controllers/
-│   │   └── produtos.controller.js
-│   ├── helpers/
-│   │   └── helpers.js
-│   ├── models/
-│   │   └── Produto.js
-│   ├── routes/
-│   │   └── produtos.routes.js
-│   ├── services/
-│   │   └── produtos.service.js
-│   ├── database.js
-│   ├── server.js
-│   ├── testeBanco.js
-│   ├── package.json
-│   └── .env
-│
-└── frontend/
-    ├── assets/
-    ├── css/
-    │   └── search.css
-    ├── js/
-    │   ├── components/
-    │   │   ├── SearchBox.js
-    │   │   └── SearchResultItem.js
-    │   ├── pages/
-    │   │   ├── ProdutoPage.js
-    │   │   ├── ResultadosPage.js
-    │   │   └── CategoriaPage.js
-    │   ├── api.js
-    │   ├── config.js
-    │   ├── resultados.main.js
-    │   └── categoria.main.js
-    ├── index.html
-    ├── resultados.html
-    ├── produto.html
-    └── categoria.html
-
-Observação:
-CategoriaPage e o endpoint de classificação fazem parte da evolução atualmente em desenvolvimento.
 
 ============================================================
 MODELAGEM DO PRODUTO
@@ -561,37 +506,16 @@ cd backend
 npm run dev
 
 Saída esperada:
-
 MongoDB conectado.
-
-================================
- VM INDUSTRIAL API
-================================
-
-Servidor: http://localhost:3000
-API: http://localhost:3000/api/produtos
-Busca: http://localhost:3000/api/produtos/search?q=motor
-
-================================
-
-============================================================
-TESTANDO O BANCO
-============================================================
-
-node testeBanco.js
-
-Na base utilizada durante o desenvolvimento foram validados 8.650 produtos importados.
 
 ============================================================
 EXECUTANDO O FRONTEND
 ============================================================
 
 Não abra com file://
-
 Use Live Server.
 
 Exemplo:
-
 http://127.0.0.1:5501/index.html
 
 ============================================================
@@ -706,11 +630,6 @@ PRÓXIMAS EVOLUÇÕES
 - solicitação de orçamento;
 - autenticação administrativa.
 
-Próxima evolução planejada:
-
-Materiais Elétricos → CONTROLS
-Automação Industrial → DRIVES
-
 ============================================================
 STATUS
 ============================================================
@@ -734,12 +653,6 @@ LICENÇA
 ============================================================
 
 Projeto desenvolvido para uso da VM Industrial.
-
 O código, dados de produtos, identidade visual, imagens e demais ativos podem estar sujeitos aos direitos de seus respectivos proprietários.
 
-============================================================
-OBSERVAÇÕES
-============================================================
 
-- /salvar-email não foi documentado como endpoint funcional porque a implementação do backend não foi confirmada.
-- /api/produtos/classificacao está documentado como em desenvolvimento.
