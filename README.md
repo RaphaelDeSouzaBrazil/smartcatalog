@@ -23,21 +23,21 @@ O frontend consome exclusivamente a API do backend.
 
 Browser
    │
-   ▼
+   
 Frontend
 HTML + CSS + JavaScript
    │
    │ HTTP / JSON
-   ▼
+   
 Express API
    │
-   ▼
+   
 Services
    │
-   ▼
+   
 Mongoose
    │
-   ▼
+   
 MongoDB
 
 Essa separação permite que futuramente o mesmo backend seja consumido por outros clientes, como um aplicativo mobile, painel administrativo ou outro frontend.
