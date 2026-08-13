@@ -600,23 +600,6 @@ PRÓXIMAS EVOLUÇÕES
 - solicitação de orçamento;
 - autenticação administrativa.
 
-
-STATUS
-
-Importação MongoDB             OK
-API de produtos                OK
-Busca                          OK
-Busca por múltiplos campos     OK
-Dropdown                       OK
-Página de resultados           OK
-Paginação                      OK
-Ordenação frontend             OK
-Página de produto              OK
-Produto por slug               OK
-Fallback de imagens            OK
-Ambientes                      OK
-Categorias/departamentos       Em desenvolvimento
-
 ============================================================
 LICENÇA
 ============================================================
