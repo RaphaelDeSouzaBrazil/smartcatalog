@@ -13,9 +13,8 @@ A solução foi construída com foco em:
 - separação entre frontend e backend;
 - preparação para ambientes de desenvolvimento, homologação e produção.
 
-============================================================
+
 VISÃO GERAL
-============================================================
 
 A aplicação é dividida em duas partes principais:
 
@@ -42,9 +41,8 @@ MongoDB
 
 Essa separação permite que futuramente o mesmo backend seja consumido por outros clientes, como um aplicativo mobile, painel administrativo ou outro frontend.
 
-============================================================
+
 PROBLEMA QUE O PROJETO RESOLVE
-============================================================
 
 A fonte original dos dados é uma planilha com informações como:
 - Código SAP
@@ -70,9 +68,8 @@ Utilizar diretamente uma planilha para consulta comercial traz vários problemas
 
 A solução foi importar e normalizar os produtos em um banco MongoDB, disponibilizando-os através de uma API REST.
 
-============================================================
+
 STACK
-============================================================
 
 Frontend
 - HTML5
@@ -95,9 +92,8 @@ Dados
 - MongoDB Cloud preparado para produção
 - Importação da base de produtos originalmente proveniente de planilha
 
-============================================================
+
 ARQUITETURA
-============================================================
 
 O backend segue uma separação em camadas:
 
@@ -130,9 +126,9 @@ Principais operações:
 Models
 Representam os documentos armazenados no MongoDB através do Mongoose.
 
-============================================================
+
 MODELAGEM DO PRODUTO
-============================================================
+
 
 Cada produto possui uma estrutura semelhante a:
 
@@ -164,9 +160,8 @@ Cada produto possui uma estrutura semelhante a:
     ativo: true
 }
 
-============================================================
+
 NORMALIZAÇÃO DOS DADOS
-============================================================
 
 Um ponto importante da arquitetura é o campo descricaoBusca.
 
@@ -184,9 +179,8 @@ A normalização ajuda a lidar com:
 - pesquisa textual;
 - consistência dos dados.
 
-============================================================
+
 SLUGS
-============================================================
 
 Cada produto possui um slug único.
 
@@ -204,9 +198,8 @@ produto.html?slug=reator-dessintonia-drw7-152v53
 
 em vez de expor diretamente IDs internos do MongoDB.
 
-============================================================
+
 SISTEMA DE BUSCA
-============================================================
 
 A busca foi uma das partes centrais do projeto.
 
@@ -234,9 +227,7 @@ A busca pode consultar campos como:
 - categoria
 - especificacoes
 
-============================================================
 BUSCA COM MÚLTIPLAS PALAVRAS
-============================================================
 
 Uma pesquisa como:
 
@@ -262,9 +253,7 @@ Exemplo:
 descricao → motor
 fabricante → WEG
 
-============================================================
 PAGINAÇÃO
-============================================================
 
 A API trabalha com:
 
@@ -287,9 +276,7 @@ Resposta:
     "produtos": []
 }
 
-============================================================
 FRONTEND
-============================================================
 
 SearchBox.js
 Responsável pelo campo de busca do navbar.
@@ -350,9 +337,7 @@ Express
       ↓
 MongoDB
 
-============================================================
 API.JS
-============================================================
 
 Centraliza a comunicação entre frontend e backend.
 
@@ -366,9 +351,8 @@ api.getDepartamento()
 api.getFamilia()
 api.getCategoria()
 
-============================================================
+
 CONFIGURAÇÃO DE AMBIENTES
-============================================================
 
 Exemplo:
 
@@ -392,9 +376,8 @@ const CONFIG = {
     }
 };
 
-============================================================
+
 API
-============================================================
 
 Base local:
 
@@ -446,9 +429,7 @@ Mapeamento planejado:
 Materiais Elétricos → CONTROLS
 Automação Industrial → DRIVES
 
-============================================================
 ORDEM DAS ROTAS
-============================================================
 
 router.get("/search", controller.search);
 router.get("/classificacao", controller.findByClassificacao);
@@ -458,9 +439,8 @@ router.get("/:id", controller.findById);
 
 Rotas genéricas como /:id devem ficar por último.
 
-============================================================
+
 INSTALAÇÃO
-============================================================
 
 Pré-requisitos:
 - Node.js
@@ -472,16 +452,13 @@ Opcionalmente:
 - VS Code
 - Live Server
 
-============================================================
+
 CLONANDO O PROJETO
-============================================================
 
 git clone <URL_DO_REPOSITORIO>
 cd catalogo
 
-============================================================
 CONFIGURAÇÃO DO BACKEND
-============================================================
 
 cd backend
 npm install
@@ -489,7 +466,7 @@ npm install
 Crie .env:
 
 PORT=3000
-MONGO_URI=mongodb://127.0.0.1:27017/vmindustrial
+MONGO_URI=mongodb://127.0.0.1:27017/nome
 
 .gitignore recomendado:
 
@@ -498,9 +475,7 @@ node_modules/
 uploads/
 .DS_Store
 
-============================================================
 EXECUTANDO O BACKEND
-============================================================
 
 cd backend
 npm run dev
@@ -537,9 +512,8 @@ servir a pasta frontend/ via Live Server.
 Exemplo:
 http://127.0.0.1:5501/index.html
 
-============================================================
+
 TESTE RÁPIDO
-============================================================
 
 1. Testar:
 GET /api/produtos/search?q=motor
@@ -557,9 +531,8 @@ resultados.html?q=motor
 6. Abrir produto:
 produto.html?slug=...
 
-============================================================
+
 PRINCIPAIS DESAFIOS RESOLVIDOS
-============================================================
 
 1. Transformação da planilha em banco de dados
 2. Pesquisa em milhares de produtos
@@ -570,9 +543,8 @@ PRINCIPAIS DESAFIOS RESOLVIDOS
 7. Dropdown de pesquisa
 8. Estados de loading, vazio e erro
 
-============================================================
+
 SEGURANÇA E BOAS PRÁTICAS
-============================================================
 
 - .env fora do Git;
 - MongoDB acessado apenas pelo backend;
@@ -587,9 +559,8 @@ SEGURANÇA E BOAS PRÁTICAS
 - fallback para imagens;
 - tratamento de erros HTTP.
 
-============================================================
+
 PERFORMANCE
-============================================================
 
 Para consultas classificadas, a arquitetura prevista utiliza:
 
@@ -610,9 +581,8 @@ Express
 ↓
 Frontend
 
-============================================================
+
 PRÓXIMAS EVOLUÇÕES
-============================================================
 
 - navegação por departamento;
 - navegação por família;
@@ -630,9 +600,8 @@ PRÓXIMAS EVOLUÇÕES
 - solicitação de orçamento;
 - autenticação administrativa.
 
-============================================================
+
 STATUS
-============================================================
 
 Importação MongoDB             OK
 API de produtos                OK
